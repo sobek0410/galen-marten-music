@@ -203,8 +203,10 @@
       "startTime24": "18:00",
       "endTime24": "22:00",
       "address": "5826 E. Harbor Road, Marblehead, OH 43452",
-      "note": "Hosted by Lisa Red. Ticket details coming soon.",
-      "image": "/assets/img/shows/comedy-and-music-night-rooted-souls.svg"
+      "note": "Hosted by Lisa Red. Tickets $20. Cash bar available. Seats and tables are first come, first served. For tickets and information, call Rose at (440) 223-7673.",
+      "image": "/assets/img/shows/comedy-and-music-night-rooted-souls.svg",
+      "rsvpUrl": "https://soulstretchyogaandcycle.com/events",
+      "rsvpLabel": "Event information"
     },
     {
       "venue": "Comedy and Music Night at The Venue at Rooted Souls",
@@ -213,8 +215,10 @@
       "startTime24": "18:00",
       "endTime24": "22:00",
       "address": "5826 E. Harbor Road, Marblehead, OH 43452",
-      "note": "Hosted by Lisa Red. Ticket details coming soon.",
-      "image": "/assets/img/shows/comedy-and-music-night-rooted-souls.svg"
+      "note": "Hosted by Lisa Red. Tickets $20. Cash bar available. Seats and tables are first come, first served. For tickets and information, call Rose at (440) 223-7673.",
+      "image": "/assets/img/shows/comedy-and-music-night-rooted-souls.svg",
+      "rsvpUrl": "https://soulstretchyogaandcycle.com/events",
+      "rsvpLabel": "Event information"
     }
   ]
 }
