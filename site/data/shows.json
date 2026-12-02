@@ -195,6 +195,26 @@
       "image": "/assets/img/shows/cabin-fever-2026-11-27.webp",
       "rsvpUrl": "https://soulstretchyogaandcycle.com/events",
       "rsvpLabel": "Event information"
+    },
+    {
+      "venue": "Comedy and Music Night at The Venue at Rooted Souls",
+      "city": "Marblehead, Ohio",
+      "date": "2027-01-29",
+      "startTime24": "18:00",
+      "endTime24": "22:00",
+      "address": "5826 E. Harbor Road, Marblehead, OH 43452",
+      "note": "Hosted by Lisa Red. Ticket details coming soon.",
+      "image": "/assets/img/shows/comedy-and-music-night-rooted-souls.svg"
+    },
+    {
+      "venue": "Comedy and Music Night at The Venue at Rooted Souls",
+      "city": "Marblehead, Ohio",
+      "date": "2027-02-26",
+      "startTime24": "18:00",
+      "endTime24": "22:00",
+      "address": "5826 E. Harbor Road, Marblehead, OH 43452",
+      "note": "Hosted by Lisa Red. Ticket details coming soon.",
+      "image": "/assets/img/shows/comedy-and-music-night-rooted-souls.svg"
     }
   ]
 }
