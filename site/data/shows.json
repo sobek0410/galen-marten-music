@@ -207,6 +207,16 @@
       "image": "/assets/img/shows/comedy-and-music-night-rooted-souls.svg",
       "rsvpUrl": "https://soulstretchyogaandcycle.com/events",
       "rsvpLabel": "Event information"
+    },
+    {
+      "venue": "Avon Lake Summer Market Series",
+      "city": "Avon Lake, Ohio",
+      "date": "2027-06-17",
+      "startTime24": "17:30",
+      "endTime24": "20:00",
+      "address": "Veterans’ Memorial Park, 32756 Lake Road, Avon Lake, OH 44012",
+      "note": "Galen Marten plays a solo set at Veterans’ Memorial Park.",
+      "image": "/assets/img/shows/avon-lake-summer-market-2027-06-17.svg"
     }
   ]
 }
