@@ -139,6 +139,11 @@ No build step, no framework. Deployed via GitHub → Netlify auto-deploy; `netli
 
 ## Gotchas
 
+- **Printful's `confirm` is a query parameter** (`POST /orders?confirm=true`).
+  Putting `confirm: true` in the JSON body is silently ignored, so orders stay
+  drafts. That shipped until Dec 2026; Galen's two Nov 14 test orders sat
+  unconfirmed because of it.
+
 - **Never put apostrophes (or any quote) in a form's `data-*` attributes.**
   Netlify's form post-processor rewrites `<form>` tags at deploy time, switching
   to single quotes and backslash-escaping apostrophes — which HTML doesn't

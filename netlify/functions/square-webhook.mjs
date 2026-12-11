@@ -102,7 +102,6 @@ export default async (req) => {
   const total = (n) => ((n || 0) / 100).toFixed(2);
   const pfOrder = {
     external_id: orderId,
-    confirm,
     recipient: {
       name:
         recipient.display_name ||
@@ -125,7 +124,10 @@ export default async (req) => {
     },
   };
 
-  const pres = await fetch('https://api.printful.com/orders', {
+  // Printful reads `confirm` from the QUERY STRING only; a `confirm` field in
+  // the JSON body is silently ignored and the order stays a draft (that bug
+  // left the Nov 2026 orders unshipped).
+  const pres = await fetch(`https://api.printful.com/orders${confirm ? '?confirm=true' : ''}`, {
     method: 'POST',
     headers: pfHeaders,
     body: JSON.stringify(pfOrder),
@@ -136,7 +138,7 @@ export default async (req) => {
     return fail(`Printful order failed: ${JSON.stringify(pdata.error || pdata).slice(0, 200)}`, 502);
   }
   console.log(
-    `Printful order ${pdata.result.id} created (${confirm ? 'confirmed' : 'draft'}) for Square order ${orderId}`
+    `Printful order ${pdata.result.id} created, status "${pdata.result.status}" (confirm requested: ${confirm}) for Square order ${orderId}`
   );
   return ok('order created');
 };
