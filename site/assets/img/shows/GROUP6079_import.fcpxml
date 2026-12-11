@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE fcpxml>
+<fcpxml version="1.13">
+  <resources>
+    <format id="f1" name="FFVideoFormat2160p2997" frameDuration="1001/30000s" width="3840" height="2160" colorSpace="1-1-1 (Rec. 709)"/>
+    <asset id="aR" name="RZR_CREW_IMG6079_parallax_v1" start="0s" duration="110110/30000s" hasVideo="1" format="f1" videoSources="1">
+      <media-rep kind="original-media" src="file:///Volumes/D2_L_F_A/AM_I_HAPPY_%3F/ASSETS/MOGRAPH_TRIP_PHOTOS_ALIVE/RZR_CREW_IMG6079_parallax_v1.mov"/>
+    </asset>
+  </resources>
+  <library>
+    <event name="MOGRAPH · TRIP PHOTOS ALIVE">
+      <asset-clip ref="aR" name="8 · RZR CREW GROUP (IMG_6079) parallax" offset="0s" duration="110110/30000s" format="f1"/>
+    </event>
+  </library>
+</fcpxml>
