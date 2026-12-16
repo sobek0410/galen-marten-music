@@ -217,6 +217,33 @@
       "address": "Veterans’ Memorial Park, 32756 Lake Road, Avon Lake, OH 44012",
       "note": "Galen Marten plays a solo set at Veterans’ Memorial Park.",
       "image": "/assets/img/shows/avon-lake-summer-market-2027-06-17.svg"
+    },
+    {
+      "venue": "Pier Pub",
+      "city": "Huron, Ohio",
+      "date": "2027-07-11",
+      "startTime24": "18:00",
+      "address": "38 Main St, Huron, OH 44839",
+      "note": "Live music with Galen Marten, one-man band.",
+      "image": "/assets/img/shows/pier-pub-2027-07-11.svg"
+    },
+    {
+      "venue": "Pier Pub",
+      "city": "Huron, Ohio",
+      "date": "2027-08-14",
+      "startTime24": "18:00",
+      "address": "38 Main St, Huron, OH 44839",
+      "note": "Live music with Galen Marten, one-man band.",
+      "image": "/assets/img/shows/pier-pub-2027-08-14.svg"
+    },
+    {
+      "venue": "Pier Pub",
+      "city": "Huron, Ohio",
+      "date": "2027-09-11",
+      "startTime24": "18:00",
+      "address": "38 Main St, Huron, OH 44839",
+      "note": "Live music with Galen Marten, one-man band.",
+      "image": "/assets/img/shows/pier-pub-2027-09-11.svg"
     }
   ]
 }
