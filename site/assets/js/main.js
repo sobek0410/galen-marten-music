@@ -21,6 +21,22 @@
   });
 
 
+  /* Add SoundCloud to the shared footer on pages without a static link. */
+  d.querySelectorAll('.site-footer .footer-col ul').forEach(function (list) {
+    var spotify = list.querySelector('a[href^="https://open.spotify.com/artist/"]');
+    var soundCloudUrl = 'https://soundcloud.com/galen-marten';
+    if (!spotify || list.querySelector('a[href="' + soundCloudUrl + '"]')) return;
+
+    var item = d.createElement('li');
+    var link = d.createElement('a');
+    link.href = soundCloudUrl;
+    link.target = '_blank';
+    link.rel = 'noopener';
+    link.textContent = 'SoundCloud';
+    item.appendChild(link);
+    spotify.closest('li').insertAdjacentElement('afterend', item);
+  });
+
   /* ---------- Mobile nav ---------- */
   var toggle = d.querySelector('.nav-toggle');
   if (toggle) {
