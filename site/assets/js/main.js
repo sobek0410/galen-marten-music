@@ -273,9 +273,10 @@
       action: 'TEMPLATE',
       text: 'Galen Marten Music at ' + show.venue,
       dates: start + '/' + end,
-      location: show.address || (show.venue + ', ' + show.city),
+      location: show.online ? show.rsvpUrl : show.address || (show.venue + ', ' + show.city),
       details: (show.note ? show.note + '\n\n' : '') + 'galenmartenmusic.com'
     });
+    if (show.timeZone) params.set('ctz', show.timeZone);
     return 'https://calendar.google.com/calendar/render?' + params.toString();
   }
   function defaultEnd(start24) {
@@ -318,7 +319,7 @@
     return '<div class="gig-actions">' +
       (show.rsvpUrl ? '<a class="btn btn-dark" href="' + esc(show.rsvpUrl) + '" target="_blank" rel="noopener">' + esc(show.rsvpLabel || 'RSVP') + '</a>' : '') +
       '<a class="btn btn-dark" href="' + gcalUrl(show) + '" target="_blank" rel="noopener">Add to calendar</a>' +
-      '<a class="btn btn-quiet" href="' + mapsUrl(show) + '" target="_blank" rel="noopener">Directions</a>' +
+      (show.online ? '' : '<a class="btn btn-quiet" href="' + mapsUrl(show) + '" target="_blank" rel="noopener">Directions</a>') +
     '</div>';
   }
 
