@@ -126,6 +126,19 @@
       "image": "/assets/img/shows/logans-irish-pub-2027-01-08.webp"
     },
     {
+      "venue": "Galen Marten on Live From Cleveland",
+      "city": "WRUW 91.1 FM · livestream",
+      "date": "2027-03-04",
+      "startTime24": "22:00",
+      "endTime24": "23:00",
+      "timeZone": "America/New_York",
+      "online": true,
+      "note": "10–11 p.m. Eastern. Galen Marten plays originals, including songs from his upcoming album One Band Man, with special guest Andy Pastor on violin.",
+      "image": "/assets/img/shows/live-from-cleveland-2027-03-04.webp",
+      "rsvpUrl": "https://www.youtube.com/wruwfm",
+      "rsvpLabel": "Watch on YouTube"
+    },
+    {
       "venue": "Pier Pub",
       "city": "Huron, Ohio",
       "date": "2027-03-20",
