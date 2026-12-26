@@ -528,6 +528,7 @@ p, li, blockquote { text-wrap: pretty; } /* orphan control where supported */
   line-height: 1.1;
   color: var(--ink);
 }
+.gig-date { margin-top: 0.4rem; font-size: 1rem; font-weight: 700; color: var(--ink); }
 .gig-meta { margin-top: 0.4rem; font-size: 1.01562rem; letter-spacing: 0.06em; color: var(--leather); text-transform: uppercase; }
 .gig-meta .sep { margin-inline: 0.5em; color: var(--paper-dim); }
 .gig-note { margin-top: 0.5rem; font-style: italic; color: var(--ink-soft); }

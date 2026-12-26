@@ -307,9 +307,14 @@
     '</div>';
   }
 
+  var gigDateFormatter = new Intl.DateTimeFormat('en-US', {
+    weekday: 'long', month: 'long', day: 'numeric', year: 'numeric'
+  });
+
   function gigInfoHtml(show, dt, timeStr) {
-    return '<p class="visually-hidden">' + esc(MONTHS[dt.getMonth()] + ' ' + dt.getDate() + ', ' + dt.getFullYear()) + '</p>' +
-      '<h3 class="gig-venue">' + esc(show.venue) + '</h3>' +
+    return '<h3 class="gig-venue">' + esc(show.venue) + '</h3>' +
+      '<p class="gig-date"><time datetime="' + esc(show.date) + '">' +
+        esc(gigDateFormatter.format(dt)) + '</time></p>' +
       '<p class="gig-meta">' + esc(show.city) +
         (timeStr ? '<span class="sep">/</span>' + esc(timeStr) : '') + '</p>' +
       (show.note ? '<p class="gig-note">' + esc(show.note) + '</p>' : '');
