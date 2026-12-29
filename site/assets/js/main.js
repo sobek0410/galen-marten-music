@@ -269,6 +269,11 @@
     var start = fmt(dt, show.startTime24);
     var endT = show.endTime24 || defaultEnd(show.startTime24);
     var end = fmt(dt, endT);
+    if (show.timeTbd) {
+      start = fmt(dt, '00:00').slice(0, 8);
+      dt.setDate(dt.getDate() + 1);
+      end = fmt(dt, '00:00').slice(0, 8);
+    }
     var params = new URLSearchParams({
       action: 'TEMPLATE',
       text: 'Galen Marten Music at ' + show.venue,
@@ -331,7 +336,7 @@
   function gigHtml(show) {
     var dt = parseLocalDate(show.date);
     var time = fmtTime(show.startTime24);
-    var timeStr = time + (show.endTime24 ? '–' + fmtTime(show.endTime24) : '');
+    var timeStr = show.timeTbd ? 'Time TBD' : time + (show.endTime24 ? '–' + fmtTime(show.endTime24) : '');
     var img = show.image
       ? '<div class="gig-art"><img src="' + esc(show.image) + '" alt="' + esc('Show art for ' + show.venue) + '" loading="lazy" width="800" height="533"></div>'
       : '';
@@ -346,7 +351,7 @@
   function gigCardHtml(show) {
     var dt = parseLocalDate(show.date);
     var time = fmtTime(show.startTime24);
-    var timeStr = time + (show.endTime24 ? '–' + fmtTime(show.endTime24) : '');
+    var timeStr = show.timeTbd ? 'Time TBD' : time + (show.endTime24 ? '–' + fmtTime(show.endTime24) : '');
     var media = show.image
       ? '<div class="card-media"><img src="' + esc(show.image) + '" alt="' + esc('Show art for ' + show.venue) + '" loading="lazy" width="800" height="533">' + stubHtml(dt) + '</div>'
       : '<div class="card-media card-media--empty">' + stubHtml(dt) + '</div>';
@@ -402,11 +407,11 @@
 
         // structured data for search engines, generated from the live show list
         if (fullList && upcoming.length && !d.getElementById('events-jsonld')) {
-          var events = upcoming.map(function (s) {
+          var events = upcoming.filter(function (s) { return !s.tentative; }).map(function (s) {
             return {
               '@type': 'MusicEvent',
               name: 'Galen Marten Music at ' + s.venue,
-              startDate: s.date + 'T' + (s.startTime24 || '19:00') + ':00',
+              startDate: s.timeTbd ? s.date : s.date + 'T' + (s.startTime24 || '19:00') + ':00',
               location: {
                 '@type': 'Place',
                 name: s.venue,

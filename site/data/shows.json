@@ -257,6 +257,43 @@
       "address": "38 Main St, Huron, OH 44839",
       "note": "Live music with Galen Marten, one-man band.",
       "image": "/assets/img/shows/pier-pub-2027-09-11.svg"
+    },
+    {
+      "venue": "J Bistro",
+      "city": "Sandusky",
+      "date": "2027-06-24",
+      "timeTbd": true,
+      "address": "129 W Market St, Sandusky, OH 44870",
+      "note": "Solo performance by Galen Marten.",
+      "image": "/assets/img/shows/j-bistro-2027-06-24.jpg"
+    },
+    {
+      "venue": "J Bistro",
+      "city": "Sandusky",
+      "date": "2027-07-29",
+      "timeTbd": true,
+      "address": "129 W Market St, Sandusky, OH 44870",
+      "note": "Solo performance by Galen Marten.",
+      "image": "/assets/img/shows/j-bistro-2027-07-29.jpg"
+    },
+    {
+      "venue": "J Bistro",
+      "city": "Sandusky",
+      "date": "2027-08-26",
+      "timeTbd": true,
+      "address": "129 W Market St, Sandusky, OH 44870",
+      "note": "Solo performance by Galen Marten.",
+      "image": "/assets/img/shows/j-bistro-2027-08-26.jpg"
+    },
+    {
+      "venue": "J Bistro",
+      "city": "Sandusky",
+      "date": "2027-10-23",
+      "timeTbd": true,
+      "address": "129 W Market St, Sandusky, OH 44870",
+      "note": "Witches Walk with Galen & Andy Duo. Date and lineup tentative.",
+      "image": "/assets/img/shows/j-bistro-2027-10-23.jpg",
+      "tentative": true
     }
   ]
 }
