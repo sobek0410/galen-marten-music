@@ -262,38 +262,42 @@
       "venue": "J Bistro",
       "city": "Sandusky",
       "date": "2027-06-24",
-      "timeTbd": true,
       "address": "129 W Market St, Sandusky, OH 44870",
       "note": "Solo performance by Galen Marten.",
-      "image": "/assets/img/shows/j-bistro-2027-06-24.jpg"
+      "image": "/assets/img/shows/j-bistro-2027-06-24-6-to-9.jpg",
+      "startTime24": "18:00",
+      "endTime24": "21:00"
     },
     {
       "venue": "J Bistro",
       "city": "Sandusky",
       "date": "2027-07-29",
-      "timeTbd": true,
       "address": "129 W Market St, Sandusky, OH 44870",
       "note": "Solo performance by Galen Marten.",
-      "image": "/assets/img/shows/j-bistro-2027-07-29.jpg"
+      "image": "/assets/img/shows/j-bistro-2027-07-29-6-to-9.jpg",
+      "startTime24": "18:00",
+      "endTime24": "21:00"
     },
     {
       "venue": "J Bistro",
       "city": "Sandusky",
       "date": "2027-08-26",
-      "timeTbd": true,
       "address": "129 W Market St, Sandusky, OH 44870",
       "note": "Solo performance by Galen Marten.",
-      "image": "/assets/img/shows/j-bistro-2027-08-26.jpg"
+      "image": "/assets/img/shows/j-bistro-2027-08-26-6-to-9.jpg",
+      "startTime24": "18:00",
+      "endTime24": "21:00"
     },
     {
       "venue": "J Bistro",
       "city": "Sandusky",
       "date": "2027-10-23",
-      "timeTbd": true,
       "address": "129 W Market St, Sandusky, OH 44870",
       "note": "Witches Walk with Galen & Andy Duo. Date and lineup tentative.",
-      "image": "/assets/img/shows/j-bistro-2027-10-23.jpg",
-      "tentative": true
+      "image": "/assets/img/shows/j-bistro-2027-10-23-6-to-9.jpg",
+      "tentative": true,
+      "startTime24": "18:00",
+      "endTime24": "21:00"
     }
   ]
 }
