@@ -298,6 +298,25 @@
       "tentative": true,
       "startTime24": "18:00",
       "endTime24": "21:00"
+    },
+    {
+      "venue": "The Social House at Mapleside Farms",
+      "city": "Brunswick",
+      "date": "2027-01-01",
+      "address": "294 Pearl Road, Brunswick, OH 44212",
+      "note": "New Year’s Day solo show with Galen Marten.",
+      "timeTbd": true,
+      "image": "/assets/img/shows/mapleside-social-house-2027-01-01.jpg"
+    },
+    {
+      "venue": "The Social House at Mapleside Farms",
+      "city": "Brunswick",
+      "date": "2027-02-13",
+      "address": "294 Pearl Road, Brunswick, OH 44212",
+      "note": "Galentine’s Day with Galen & Andy Duo, featuring violinist Andy Pastor.",
+      "startTime24": "12:00",
+      "endTime24": "15:00",
+      "image": "/assets/img/shows/mapleside-social-house-2027-02-13.jpg"
     }
   ]
 }
