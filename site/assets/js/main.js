@@ -366,7 +366,7 @@
     var fullList = d.getElementById('gig-list-full');
     if (!homeList && !fullList) return;
 
-    fetch('/data/shows.json')
+    fetch('/data/shows.json', { cache: 'no-cache' })
       .then(function (r) { return r.json(); })
       .then(function (data) {
         var today = new Date();
